@@ -172,7 +172,20 @@ In case of issues, check:
 4. Internet connectivity for API
 
 The system is designed to be robust and automatically recover from common errors.
+---
+## 🚀 Hosting Partner / Partenaire d'Hébergement
 
+### AN Hosting - Professional Game Server Hosting
+
+Looking for reliable hosting for your server? Check out [AN Hosting](https://anhosting.fr) for professional game server hosting solutions.
+
+**Features:**
+- 24/7 technical support
+- DDoS protection
+- Automatic backups
+- Global server locations
+
+**Visit:** [https://anhosting.fr](https://anhosting.fr)
 ---
 
 ## Français
@@ -381,18 +394,6 @@ Ce projet est libéré dans le domaine public. Voir le fichier LICENSE pour plus
 ---
 
 ## 🚀 Hosting Partner / Partenaire d'Hébergement
-
-### AN Hosting - Professional Game Server Hosting
-
-Looking for reliable hosting for your server? Check out [AN Hosting](https://anhosting.fr) for professional game server hosting solutions.
-
-**Features:**
-- 24/7 technical support
-- DDoS protection
-- Automatic backups
-- Global server locations
-
-**Visit:** [https://anhosting.fr](https://anhosting.fr)
 
 ---
 
