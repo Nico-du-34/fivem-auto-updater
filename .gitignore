@@ -1,0 +1,171 @@
+# FiveM Auto-Updater .gitignore
+
+# ===========================================
+# FiveM Server Files / Fichiers Serveur FiveM
+# ===========================================
+
+# FiveM artifacts and server files
+alpine/
+alpine.backup.*/
+fx.tar.xz
+FXServer
+citizen/
+
+# Server data and configuration
+txData/
+server.cfg
+server-data/
+
+# ===========================================
+# Logs and Temporary Files / Logs et Fichiers Temporaires
+# ===========================================
+
+# Log files
+*.log
+update.log
+cron.log
+error.log
+access.log
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# ===========================================
+# System Files / Fichiers Système
+# ===========================================
+
+# Screen session files
+.screen/
+*.screen
+
+# Process files
+*.pid
+*.lock
+
+# ===========================================
+# Version and State Files / Fichiers de Version et d'État
+# ===========================================
+
+# Current version tracking (may contain sensitive info)
+current_version.txt
+
+# Backup files
+*.backup
+*.bak
+*.old
+
+# ===========================================
+# Development Files / Fichiers de Développement
+# ===========================================
+
+# IDE and editor files
+.vscode/
+.idea/
+*.sublime-*
+.atom/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ===========================================
+# Security and Sensitive Files / Fichiers de Sécurité
+# ===========================================
+
+# Configuration files with sensitive data
+.env
+*.env
+config.local.*
+secrets.*
+
+# SSH keys and certificates
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# ===========================================
+# Package and Dependency Files / Fichiers de Paquets
+# ===========================================
+
+# Package managers
+node_modules/
+vendor/
+composer.lock
+package-lock.json
+yarn.lock
+
+# ===========================================
+# Database and Cache Files / Fichiers de Base de Données
+# ===========================================
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Cache directories
+cache/
+.cache/
+tmp/
+
+# ===========================================
+# Backup and Archive Files / Fichiers de Sauvegarde
+# ===========================================
+
+# Archive files
+*.tar
+*.tar.gz
+*.tar.xz
+*.zip
+*.rar
+*.7z
+
+# Backup directories
+backup/
+backups/
+archive/
+
+# ===========================================
+# Monitoring and Debug Files / Fichiers de Surveillance
+# ===========================================
+
+# Debug files
+debug.log
+debug/
+*.debug
+
+# Performance monitoring
+*.prof
+*.trace
+
+# ===========================================
+# Custom Exclusions / Exclusions Personnalisées
+# ===========================================
+
+# Custom server configurations
+custom/
+local/
+
+# Test files
+test_*
+*_test.*
+
+# Documentation drafts
+draft/
+drafts/
+*.draft
+
+# ===========================================
+# End of .gitignore
+# =========================================== 
